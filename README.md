@@ -2,7 +2,7 @@
 
 Film-graded athlete development and recruiting education platform.  
 **Live site:** [www.subjectreport.com](https://www.subjectreport.com)  
-**Operated by:** Trail of Joy Player Management Group, LLC
+**Operated by:** Trail of Joy Management Corp
 
 ---
 
@@ -108,5 +108,5 @@ That's it. No build process, no npm, no compilation.
 ## Brand
 
 - **Subject·Report** — athlete development and recruiting platform
-- **TOJ Advisory** — Trail of Joy Player Management Group, LLC (parent company)
+- **TOJ Advisory** — Trail of Joy Management Corp (parent company)
 - Contact: [hello@subjectreport.com](mailto:hello@subjectreport.com)
